@@ -1,0 +1,16 @@
+{
+  "name": "pelican-check",
+  "version": "0.1.0",
+  "description": "用同一份试卷复测 AI 的六项能力，另有开放挑战与模型指纹日志。",
+  "license": "MIT",
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node --test",
+    "check": "node build.cjs && node --test"
+  }
+}
